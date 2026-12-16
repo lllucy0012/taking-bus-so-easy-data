@@ -1,16 +1,1 @@
-{
-  "format": "taking-bus-so-easy-data-manifest",
-  "formatVersion": 1,
-  "dataVersion": "2026-12-15T23:02:08.507Z",
-  "generatedAt": "2026-12-15T23:20:26.469Z",
-  "file": "data.json.gz.b64",
-  "encoding": "base64",
-  "size": 2502159,
-  "downloadSize": 3380110,
-  "sha256": "178a601a8952d23496b050bfe33a06357ad57ce1206ffa420bbe1599b10adfdb",
-  "counts": {
-    "routes": 4233,
-    "stops": 16554,
-    "bbi": 107689
-  }
-}
+{"format":"taking-bus-so-easy-data-manifest","formatVersion":1,"dataVersion":"2026-12-16T23:03:13.509Z","generatedAt":"2026-12-16T23:20:25.546Z","file":"data.json.gz.b64","encoding":"base64","size":2504703,"downloadSize":3383547,"sha256":"13fcc1942ee34eeac3c7d22813c2215618106913cb29315257464572dc389437","counts":{"routes":4234,"stops":16562,"bbi":107742}}
