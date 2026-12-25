@@ -1,1 +1,23 @@
-{"format":"taking-bus-so-easy-data-manifest","formatVersion":1,"dataVersion":"2026-12-24T20:02:40.732Z","generatedAt":"2026-12-24T20:20:02.521Z","file":"data.json.gz.b64","encoding":"base64","size":2526459,"downloadSize":3412936,"sha256":"ed7b1fc084ba3d850271505c0aff83a0be9b7755d270e545122632b74d06b782","counts":{"routes":4256,"stops":16635,"bbi":107343},"noticeRegistryVersion":"2026-12-25T00:56:00+08:00","noticeCounts":{"closures":9,"diversions":188,"specialNotices":30,"removed":0}}
+{
+  "format": "taking-bus-so-easy-data-manifest",
+  "formatVersion": 1,
+  "dataVersion": "2026-12-24T20:02:40.732Z",
+  "generatedAt": "2026-12-24T20:20:02.521Z",
+  "file": "data.json.gz.b64",
+  "encoding": "base64",
+  "size": 2508405,
+  "downloadSize": 3388548,
+  "sha256": "ed4a73ab00a65bf9cd2b7bd32194e4bde87c98aaf765ca11c39aab11be191c98",
+  "counts": {
+    "routes": 4256,
+    "stops": 16635,
+    "bbi": 107343
+  },
+  "noticeRegistryVersion": "2026-12-25T10:00:00+08:00",
+  "noticeCounts": {
+    "closures": 9,
+    "diversions": 188,
+    "specialNotices": 37,
+    "removed": 0
+  }
+}
