@@ -19,5 +19,15 @@
     "diversions": 229,
     "specialNotices": 39,
     "removed": 0
+  },
+  "webBundle": {
+    "version": "2026-12-27.2",
+    "file": "web-bundle-2026-12-27.2.html.gz.b64",
+    "encoding": "base64",
+    "size": 2146910,
+    "downloadSize": 2900214,
+    "htmlSize": 7183019,
+    "sha256": "ec97972ccf0893dfd18026119d0eb5c5c59306e5bab8b4c22a3020fb47ef4e2e",
+    "minNativeVersionCode": 1843
   }
 }
