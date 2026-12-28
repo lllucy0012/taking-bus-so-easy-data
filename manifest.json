@@ -21,13 +21,13 @@
     "removed": 6
   },
   "webBundle": {
-    "version": "2026-12-28.29",
-    "file": "web-bundle-2026-12-28.29.html.gz.b64",
+    "version": "2026-12-28.30",
+    "file": "web-bundle-2026-12-28.30.html.gz.b64",
     "encoding": "base64",
-    "size": 2167141,
-    "downloadSize": 2927545,
-    "htmlSize": 7253183,
-    "sha256": "f27edfd6fab5b0b10458898e8d8460bf586f409fd8e46ded807587c0d19e67da",
+    "size": 2172338,
+    "downloadSize": 2934564,
+    "htmlSize": 7271916,
+    "sha256": "70aec7bbc1b8ce870ba048a4bfb2c370156010333981a2c5b29ad1bcabcac9e1",
     "minNativeVersionCode": 1843
   }
 }
