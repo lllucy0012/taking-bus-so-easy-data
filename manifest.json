@@ -24,10 +24,10 @@
     "version": "2026-12-28.13",
     "file": "web-bundle-2026-12-28.13.html.gz.b64",
     "encoding": "base64",
-    "size": 2153933,
-    "downloadSize": 2909701,
-    "htmlSize": 7209557,
-    "sha256": "5a9ed5169a9d1fcb6fe7bfb791eb4a1582083e049b806f0dbabaf63da7c05fe7",
+    "size": 2154739,
+    "downloadSize": 2910791,
+    "htmlSize": 7212464,
+    "sha256": "ccb0b975089271a1db1c1cb65a8ef4e905c2488e09cb4b5fa45bc45e552254c1",
     "minNativeVersionCode": 1843
   }
 }
