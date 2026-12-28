@@ -1,17 +1,17 @@
 {
   "format": "taking-bus-so-easy-data-manifest",
   "formatVersion": 1,
-  "dataVersion": "2026-12-27T20:01:56.746Z",
-  "generatedAt": "2026-12-27T20:20:02.356Z",
+  "dataVersion": "2026-12-28T20:02:44.394Z",
+  "generatedAt": "2026-12-28T20:20:02.409Z",
   "file": "data.json.gz.b64",
   "encoding": "base64",
-  "size": 2527641,
-  "downloadSize": 3414533,
-  "sha256": "2985f7502b76da8621ab91efaa9f6a7be537f4f7be4e6b49c63cd7e7a472cf21",
+  "size": 2489215,
+  "downloadSize": 3362627,
+  "sha256": "1a0cd6b8ca589931d205167134941aaf292891d9a3c3dc4f0ff510ed5abc6a9d",
   "counts": {
-    "routes": 4263,
-    "stops": 16637,
-    "bbi": 107343
+    "routes": 4264,
+    "stops": 16635,
+    "bbi": 106934
   },
   "noticeRegistryVersion": "2026-12-28T23:43:00+08:00",
   "noticeCounts": {
