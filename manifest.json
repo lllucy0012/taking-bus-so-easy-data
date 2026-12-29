@@ -5,15 +5,15 @@
   "generatedAt": "2026-12-28T20:20:02.409Z",
   "file": "data.json.gz.b64",
   "encoding": "base64",
-  "size": 2531891,
-  "downloadSize": 3420276,
-  "sha256": "c60d367c6ffbab5df749ae48c5b78e0be60cb84c186a519bb085fd566526ccaa",
+  "size": 2547138,
+  "downloadSize": 3440871,
+  "sha256": "fc2c6b8c5a65dfa50f547c9fe0c36c24ffabee67f4e44046df209d31f4cc4b58",
   "counts": {
     "routes": 4264,
     "stops": 16635,
     "bbi": 106934
   },
-  "noticeRegistryVersion": "2026-12-29T18:12:00+08:00",
+  "noticeRegistryVersion": "2026-12-29T18:24:00+08:00",
   "noticeCounts": {
     "closures": 18,
     "diversions": 521,
@@ -21,13 +21,13 @@
     "removed": 6
   },
   "webBundle": {
-    "version": "2026-12-29.29",
-    "file": "web-bundle-2026-12-29.29.html.gz.b64",
+    "version": "2026-12-29.30",
+    "file": "web-bundle-2026-12-29.30.html.gz.b64",
     "encoding": "base64",
-    "size": 2235468,
-    "downloadSize": 3019843,
-    "htmlSize": 7688632,
-    "sha256": "154d9c31fcfe2adb36105490ff54d46f5aafda287f3045cad9eb6b82e735b354",
+    "size": 2252093,
+    "downloadSize": 3042303,
+    "htmlSize": 7811566,
+    "sha256": "1f135545d2685e0f57ad1a6db1c544d89b0bf883d878d40adb5af7b3bae7b321",
     "minNativeVersionCode": 1843
   }
 }
