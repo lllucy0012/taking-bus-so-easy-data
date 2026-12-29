@@ -5,18 +5,18 @@
   "generatedAt": "2026-12-28T20:20:02.409Z",
   "file": "data.json.gz.b64",
   "encoding": "base64",
-  "size": 2525693,
-  "downloadSize": 3411903,
-  "sha256": "0957e23e535b9218fc52a04b6706422e804f4d7227908f1ad45d6167f7508e88",
+  "size": 2528498,
+  "downloadSize": 3415692,
+  "sha256": "ed03ac8c2661c4f01b990f906ea589e9923de15696249d4456469624941227d4",
   "counts": {
     "routes": 4264,
     "stops": 16635,
     "bbi": 106934
   },
-  "noticeRegistryVersion": "2026-12-29T11:43:00+08:00",
+  "noticeRegistryVersion": "2026-12-29T16:54:00+08:00",
   "noticeCounts": {
-    "closures": 15,
-    "diversions": 487,
+    "closures": 17,
+    "diversions": 521,
     "specialNotices": 64,
     "removed": 6
   },
