@@ -7,13 +7,13 @@
   "encoding": "base64",
   "size": 2573791,
   "downloadSize": 3476879,
-  "sha256": "892c4c17afb86ecd4c9d07f6ee63d6851d7cb1bab6f9c84860a2ef02631bfe91",
+  "sha256": "74b6d9a619a272e21ed65951e37647f0c27078a1f1d8fde048783fa1757220df",
   "counts": {
     "routes": 4272,
     "stops": 16633,
     "bbi": 108181
   },
-  "noticeRegistryVersion": "2027-01-03T01:24:00+08:00",
+  "noticeRegistryVersion": "2027-01-03T01:39:00+08:00",
   "noticeCounts": {
     "closures": 33,
     "diversions": 556,
